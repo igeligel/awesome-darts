@@ -44,6 +44,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 
 - [Darts Database](https://www.dartsdatabase.co.uk) - The ultimate archive of results and player profiles spanning PDC, WDF, BDO, and regional tournaments.
 - [Darts Rankings](https://www.dartsrankings.com) - Live PDC Order of Merit and race-to-? tables, updated after every tournament.
+- [Darts Nightly](https://dartsnightly.com) - PDC statistics from the leg-by-leg and dart-by-dart record: hold and break %, doubles by target, checkout odds, player comparisons and pre-match win probabilities.
 - [Dartsnews.com](https://dartsnews.com) - Daily PDC and WDF news with standings, prize money breakdowns, and results.
 
 ## DIY & Hardware
@@ -116,6 +117,7 @@ Major tournaments include the PDC World Darts Championship, Premier League Darts
 
 ### APIs & Datasets
 
+- [Darts Analytics Open Data](https://github.com/nightlydata-official/darts-analytics-open-data) - Weekly CC BY 4.0 dataset from Darts Nightly: hold and break of throw, doubles hit by target, checkout odds from every score left, a reconstructed Order of Merit since 1995 and win-probability backtests, as CSV (also on Hugging Face, Kaggle and Zenodo with a DOI).
 - No official public PDC/WDF API exists yet - community-maintained results are the best source today (see [Darts Database](https://www.dartsdatabase.co.uk)). Contributions of scraping projects or datasets are welcome.
 
 ## Contributing
