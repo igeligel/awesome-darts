@@ -43,8 +43,8 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 ### Statistics & Match Analysis
 
 - [Darts Database](https://www.dartsdatabase.co.uk) - The ultimate archive of results and player profiles spanning PDC, WDF, BDO, and regional tournaments.
-- [Darts Rankings](https://www.dartsrankings.com) - Live PDC Order of Merit and race-to-? tables, updated after every tournament.
 - [Darts Nightly](https://dartsnightly.com) - PDC statistics from the leg-by-leg and dart-by-dart record: hold and break %, doubles by target, checkout odds, player comparisons and pre-match win probabilities.
+- [Darts Rankings](https://www.dartsrankings.com) - Live PDC Order of Merit and race-to-? tables, updated after every tournament.
 - [Dartsnews.com](https://dartsnews.com) - Daily PDC and WDF news with standings, prize money breakdowns, and results.
 
 ## DIY & Hardware
