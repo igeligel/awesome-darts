@@ -23,6 +23,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 - [Dartsva](https://dartsva.com) - Personal darts coach with structured 6-week training plans (Road to 30-70 average), 2-tap scoring, free X01 multiplayer, and free practice tools.
 - [Nakka N01](https://nakka.com) - Free, polished soft-tip darts scoring program (X01, Cricket, and more) by Tomoaki Ohno.
 - [Russ Bray Darts Scorer](https://play.google.com/store/search?q=russ%20bray%20darts&c=apps) - Mobile scorer featuring the iconic voice of darts' most famous caller.
+- [Dartscorer Checkout](https://play.google.com/store/apps/details?id=com.play3rs.dartscorer) - Free Android scorer for X01 and Cricket that works fully offline with no account, with a 170 to 2 checkout table, practice games, bot opponents and player stats.
 
 ### Open Source Scorers
 
