@@ -116,6 +116,7 @@ Major tournaments include the PDC World Darts Championship, Premier League Darts
 
 ### APIs & Datasets
 
+- [Calendarts Darts API](https://calendarts.com/darts-api) - Unofficial REST API and MCP server with professional results since 1992, statistics, single darts, and win chances; free plan with 100 requests a month.
 - No official public PDC/WDF API exists yet - community-maintained results are the best source today (see [Darts Database](https://www.dartsdatabase.co.uk)). Contributions of scraping projects or datasets are welcome.
 
 ## Contributing
